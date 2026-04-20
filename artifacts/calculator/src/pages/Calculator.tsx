@@ -370,6 +370,9 @@ export default function Calculator() {
             ))}
           </div>
         )}
+        <p className={`text-center text-xs mt-4 font-semibold tracking-widest uppercase ${darkMode ? "text-white/30" : "text-black/30"}`}>
+          Made by Sunkara Himanish
+        </p>
       </div>
     </div>
   );
